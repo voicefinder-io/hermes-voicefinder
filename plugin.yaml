@@ -20,7 +20,6 @@ config_schema:
     env: VOICEFINDER_API_KEY
     label: "API key"
     description: "Your Voicefinder API key. Create one at voicefinder.io/en/developers."
-    required: true
   voice:
     type: str
     default: ""

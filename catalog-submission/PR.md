@@ -25,13 +25,20 @@ The plugin is built and maintained by Voicefinder, the company behind the API (s
 
 ## Compatibility (rule 14)
 
-`requires_hermes: ">=0.21.5"` in both the entry and `plugin.yaml`. Tested with Hermes `REPLACE_WITH_HERMES_VERSION`.
+`requires_hermes: ">=0.21.5"` in both the entry and `plugin.yaml`. Tested with Hermes main at `89e78672` (pyproject 1.0.6, 18 Dec 2026), Python 3.14: the real `text_to_speech` tool wrote an MP3 through the plugin, and `_plugin_pcm_streaming_provider` picked it for streaming at 24 kHz.
 
 ## Validation
 
 ```
 hermes plugins validate <checkout at the pinned sha> --install-deps
-REPLACE_WITH_OUTPUT_SUMMARY
+✓ manifest, manifest fields, requires_hermes, config schema, requires_env, oauth
+✓ loadable, python dependencies (none declared), capability probe
+✓ declared tools / hooks / middleware match registrations, built-in tool collisions
+✓ security scan — safe, no core override
+Validation passed.
+
+hermes plugins doctor <checkout> --ci
+OK: runtime discovery, manifest parsing, import, and registration passed
 ```
 
 Unit tests: `pytest -q` (31 passed). Live tests against the production API: MP3 synthesis, 24 kHz PCM streaming, and the voice list (3 passed).
