@@ -1,0 +1,66 @@
+name: voicefinder
+version: 0.1.0
+description: "Voicefinder text-to-speech (Voyager 1): 800+ voices in 55+ languages, emotion tags, AudioSeal + C2PA marked audio"
+author: Voicefinder
+kind: standalone
+manifest_version: 2
+api_version: 1
+requires_hermes: ">=0.21.5"
+license: Apache-2.0
+homepage: https://github.com/voicefinder-io/hermes-voicefinder
+tags: [tts, voice, text-to-speech, speech]
+requires_env:
+  - name: VOICEFINDER_API_KEY
+    description: "Voicefinder API key (vf_...)"
+    url: "https://voicefinder.io/en/developers"
+    secret: true
+config_schema:
+  api_key:
+    type: secret
+    env: VOICEFINDER_API_KEY
+    label: "API key"
+    description: "Your Voicefinder API key. Create one at voicefinder.io/en/developers."
+    required: true
+  voice:
+    type: str
+    default: ""
+    label: "Voice"
+    description: "voice_id from the voice picker or GET /v1/voices. Empty = Abigail (English, United States)."
+  language:
+    type: str
+    default: ""
+    label: "Language"
+    description: "Language of the text, such as en, es or pt-BR. Empty = the voice's own language."
+  speed:
+    type: float
+    default: 1.0
+    label: "Speed"
+    description: "0.85 to 1.25. Overrides the global tts.speed."
+  style_id:
+    type: str
+    default: ""
+    label: "Style"
+    description: "One of the voice's recorded styles (styles in GET /v1/voices)."
+  emotion_intensity:
+    type: float
+    default: 3
+    label: "Emotion intensity"
+    description: "How strongly emotion tags such as [excited] come through, 1 to 6."
+  instruct:
+    type: str
+    default: ""
+    label: "Read-style hint"
+    description: "Direction in your own words, up to 100 characters, such as 'warm, unhurried'."
+  streaming:
+    type: str
+    choices: [auto, "off"]
+    default: auto
+    label: "Spoken replies sentence by sentence"
+    description: "auto = voice mode plays each sentence as soon as it is ready; off = one request per reply."
+  base_url:
+    type: str
+    default: "https://api.voicefinder.io/v1"
+    label: "API base URL"
+    description: "Leave as is unless Voicefinder support gives you another endpoint."
+provides_tools: []
+provides_hooks: []

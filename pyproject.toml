@@ -1,0 +1,18 @@
+[project]
+name = "hermes-voicefinder"
+version = "0.1.0"
+description = "Voicefinder text-to-speech (Voyager 1) for Hermes Agent"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+authors = [{ name = "Voicefinder", email = "support@voicefinder.io" }]
+# httpx ships with Hermes core; declaring nothing keeps this plugin out of the shared dependency union.
+dependencies = []
+
+[project.urls]
+Homepage = "https://voicefinder.io"
+Source = "https://github.com/voicefinder-io/hermes-voicefinder"
+Documentation = "https://voicefinder.io/en/developers"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

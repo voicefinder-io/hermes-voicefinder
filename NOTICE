@@ -1,0 +1,12 @@
+hermes-voicefinder
+Copyright 2026 Voicefinder
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The plugin layout (an import-light root __init__.py whose register(ctx) adds a
+TTS provider, a _compat.py fallback for the TTSProvider base class, and the
+plugin.yaml / pyproject.toml conventions) follows fish-audio-hermes
+(https://github.com/fishaudio/fish-audio-hermes, commit 9ed2b10),
+Copyright 2026 39 AI, Inc., licensed under the Apache License, Version 2.0.
+voicefinder_tts/_compat.py is derived from fish_audio/_compat.py in that project.
+All other code was written for Voicefinder.
