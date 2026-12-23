@@ -1,6 +1,6 @@
 name: voicefinder
 version: 0.1.0
-description: "Voicefinder text-to-speech (Voyager 1): 800+ voices in 55+ languages, emotion tags, AudioSeal + C2PA marked audio"
+description: "Voicefinder text-to-speech (Voyager 1): 800+ expressive voices in 68 languages and accents, emotion tags and read direction in your own words"
 author: Voicefinder
 kind: standalone
 manifest_version: 2

@@ -2,7 +2,7 @@
 
 [Voicefinder](https://voicefinder.io) text-to-speech for [Hermes Agent](https://github.com/NousResearch/hermes-agent).
 
-The plugin adds `voicefinder` as a `text_to_speech` provider. It uses Voicefinder's Voyager 1 model: 800+ voices in 55+ languages and accents (US, British, Australian and Indian English, Spanish from Spain and Latin America, Brazilian Portuguese, French, German, Catalan…), emotion tags such as `[cheerful]` or `[whispers]`, and a read-style hint in your own words. Every clip carries an AudioSeal watermark and C2PA Content Credentials.
+The plugin adds `voicefinder` as a `text_to_speech` provider. It uses Voicefinder's Voyager 1 model: 800+ voices in 68 languages and accents (US, British, Australian and Indian English, Spanish from Spain and Latin America, Brazilian Portuguese, French, German, Catalan…), emotion tags such as `[cheerful]` or `[whispers]`, and a read-style hint in your own words.
 
 This plugin is built and maintained by Voicefinder, the company behind the API.
 
@@ -99,7 +99,7 @@ Browse and listen at <https://voicefinder.io>.
 - **Credentials:** the key is read only through Hermes's `agent.secret_scope.get_secret("VOICEFINDER_API_KEY")`, in the active profile. It is sent only in the `xi-api-key` header to the configured base URL, redirects are not followed, and error messages never include it.
 - **Cost:** synthesis spends credits from your Voicefinder account. Listing voices is free.
 - **Data:** Voicefinder processes the text to produce the audio. See <https://voicefinder.io/legal/privacy-ai>.
-- **Marking:** every clip carries an AudioSeal watermark and C2PA Content Credentials stating it was generated with AI.
+- **EU AI Act labelling:** every clip is marked as AI-generated (inaudible watermark and C2PA Content Credentials), as the AI Act requires.
 
 ## Development
 

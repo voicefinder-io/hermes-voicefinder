@@ -62,7 +62,7 @@ class VoicefinderTTSProvider(TTSProvider):
         return {
             "name": "Voicefinder",
             "badge": "paid",
-            "tag": "800+ voices in 55+ languages, emotion tags, AudioSeal + C2PA marking",
+            "tag": "800+ expressive voices in 68 languages, emotion tags and read direction",
             "env_vars": [{"key": settings.API_KEY_ENV, "prompt": "Voicefinder API key", "url": SETUP_URL}],
         }
 
